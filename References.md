@@ -9,3 +9,5 @@ http://www.takasila.com/computer/java/java-javafx-intellij/%E0%B8%95%E0%B8%AD%E0
 https://docs.oracle.com/javase/7/docs/api/java/awt/Robot.html
 https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html
 http://stackoverflow.com/questions/11627272/how-to-automate-mouse-and-keyboard
+
+http://stackoverflow.com/questions/784414/simulate-a-key-held-down-in-java
