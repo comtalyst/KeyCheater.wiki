@@ -11,3 +11,5 @@ https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html
 http://stackoverflow.com/questions/11627272/how-to-automate-mouse-and-keyboard
 
 http://stackoverflow.com/questions/784414/simulate-a-key-held-down-in-java
+
+http://forum.melloware.com/viewtopic.php?f=4&t=3083
